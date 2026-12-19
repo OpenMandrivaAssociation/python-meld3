@@ -1,11 +1,11 @@
 Summary:	HTML/XML templating system for Python
 Name:		python-meld3
 Version:	2.0.1
-Release:	2
+Release:	3
 
 License:	BSD
 Group:		Development/Python 
-URL:		https://www.plope.com/software/meld3/
+URL:		https://github.com/supervisor/meld3
 Source0:	http://pypi.python.org/packages/source/m/meld3/meld3-%{version}.tar.gz
 BuildArch:	noarch
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-root
